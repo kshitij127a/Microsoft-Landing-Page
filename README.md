@@ -12,28 +12,6 @@ A pixel-perfect clone of the [Microsoft Homepage](https://www.microsoft.com) bui
 
 ---
 
-## Features
-
-- **Responsive Navigation Bar** — Microsoft logo, nav links, search, cart, and profile icon
-- **Hero Section** — Full-width banner image with overlay text and CTA button
-- **Slideshow Controls** — Play, previous, next, and pagination indicators
-- **Quick Shop Links** — Icons and links for Microsoft 365, Xbox, Windows, and Surface
-- **Product Cards** — Grid of products (Surface Pro, Xbox Game Pass, Xbox Series X/S)
-- **Promotional Banners** — Windows 11 and Sustainability campaign banners
-- **Business Section** — Dedicated cards for Surface, Microsoft 365 Copilot, Azure AI, and Windows 11 for Business
-- **Social Media Links** — Facebook, Twitter/X, and YouTube icons
-- **Footer** — Multi-column link grid with regional settings and legal links
-
----
-
-## Tech Stack
-
-| Technology | Usage |
-|---|---|
-| HTML5 | Page structure and semantics |
-| CSS3 | Styling, layout (Flexbox), positioning |
-| [Remix Icon](https://remixicon.com/) (CDN) | Icons (search, cart, arrows, social) |
-| Microsoft CDN | Product images |
 
 ---
 
